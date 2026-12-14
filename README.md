@@ -1,4 +1,8 @@
 # Sample GenLayer project
+
+**Live sample app:** https://truthpost-genlayer.pages.dev/
+
+The site is hosted on Cloudflare Pages. GenLayer contract reads currently fail with `invalid_contract malformed_runner` on the existing deployed contract.
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/license/mit/)
 [![Discord](https://img.shields.io/badge/Discord-Join%20us-5865F2?logo=discord&logoColor=white)](https://discord.gg/8Jm4v89VAu)
 [![Telegram](https://img.shields.io/badge/Telegram--T.svg?style=social&logo=telegram)](https://t.me/genlayer)
